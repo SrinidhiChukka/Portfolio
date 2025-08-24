@@ -13,6 +13,7 @@ A modern, responsive portfolio website showcasing my skills as a **Web Developer
 ## 🛠️ Technologies Used
 
 ### Frontend
+
 - **HTML5**: Semantic markup and structure
 - **CSS3**: Modern styling with flexbox, grid, and animations
 - **JavaScript**: Interactive functionality and smooth animations
@@ -20,6 +21,7 @@ A modern, responsive portfolio website showcasing my skills as a **Web Developer
 - **Google Fonts**: Beautiful typography (Poppins font family)
 
 ### Skills Showcased
+
 - **Frontend Development**: HTML, CSS, JavaScript, React, Bootstrap
 - **Backend Development**: Java, Python, C
 - **Database**: MySQL, DBMS
